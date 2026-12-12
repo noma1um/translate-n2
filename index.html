@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulug‘bek.ai | AI Translator</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">
+        <span class="brain">✿</span>
+        <span>Ulug‘bek<span class="green">.ai</span></span>
+    </a>
+
+    <nav>
+        <a href="#home" class="active">Bosh sahifa</a>
+        <a href="#translator">Tarjimon</a>
+        <a href="#history">Tarix</a>
+        <a href="#settings">Sozlamalar</a>
+    </nav>
+
+    <div class="nav-right">
+        <button class="language">🌐 O‘zbekcha⌄</button>
+        <button class="theme" id="themeBtn">☾</button>
+    </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+    <div class="background-word">English.ai</div>
+
+    <div class="hero-text">
+        <h1>
+            Inglizcha matnlarni<br>
+            o‘zbek tiliga <span>tarjima qiling</span>
+        </h1>
+        <p>Sun’iy intellekt yordamida tez, aniq va sifatli tarjima.</p>
+    </div>
+
+    <div class="cloud">
+        <div class="bulb">💡</div>
+        <div>
+            <h3>Qanday yoziladi?</h3>
+            <p>Matnni inglizcha yozing, AI uni tahlil qilib o‘zbek tiliga tarjima qiladi. Xatolarni ham ko‘rsatadi!</p>
+        </div>
+    </div>
+</section>
+
+<section class="translator" id="translator">
+
+    <div class="panel">
+
+        <div class="panel-top">
+            <button class="lang-select">🇬🇧 Inglizcha <span>⌄</span></button>
+
+            <div class="tools">
+                <button id="speakInput" title="Talaffuzni eshitish">🔊</button>
+                <button id="micBtn" title="Ovoz orqali yozish">🎙</button>
+                <button id="clearBtn" title="Tozalash">⌫</button>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <textarea id="englishInput" maxlength="1000"
+                placeholder="Inglizcha matnni kiriting..."></textarea>
+            <div class="counter"><span id="count">0</span>/1000</div>
+        </div>
+
+        <div class="error-box" id="errorBox">
+            <strong>⚠ Xatolar tekshiriladi</strong>
+            <p id="correction">Matn yozing va AI tekshirish tugmasini bosing.</p>
+            <p id="correctVersion"></p>
+        </div>
+
+        <div class="suggestions">
+            <button class="suggestion">I am a student</button>
+            <button class="suggestion">I like football</button>
+            <button class="suggestion">I go to school</button>
+            <button class="suggestion">Hello</button>
+        </div>
+
+        <button class="translate-btn" id="translateBtn">
+            ✨ AI orqali tarjima qilish
+        </button>
+    </div>
+
+    <button class="swap" id="swapBtn">⇄</button>
+
+    <div class="panel output-panel">
+
+        <div class="panel-top">
+            <button class="lang-select">🇺🇿 O‘zbek <span>⌄</span></button>
+        </div>
+
+        <div class="output-area" id="translation">
+            Tarjima shu yerda paydo bo‘ladi...
+        </div>
+
+        <div class="output-actions">
+            <button id="speakOutput">🔊 O‘qish</button>
+            <button id="copyBtn">▣ Nusxa olish</button>
+            <button id="explainBtn">🧠 AI</button>
+        </div>
+    </div>
+</section>
+
+<div class="status" id="status"></div>
+
+<section class="features">
+    <div class="feature">
+        <div class="feature-icon green-icon">⚡</div>
+        <h3>Sun’iy intellekt</h3>
+        <p>Matnni chuqur tahlil qilib, eng to‘g‘ri tarjimani beradi.</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon purple-icon">🔊</div>
+        <h3>Ovozli o‘qish</h3>
+        <p>Inglizcha so‘zlarning talaffuzini tinglang.</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon blue-icon">▣</div>
+        <h3>Nusxa olish</h3>
+        <p>Tarjimani bitta tugma bilan nusxalang.</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon yellow-icon">◷</div>
+        <h3>Tarix</h3>
+        <p>Tarjimalaringizni ko‘rish imkoniyati.</p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    © 2026 <strong>Ulug‘bek.ai</strong> |
+    Sun’iy intellekt tarjimon
+</footer>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+<script src="script.js"></script>
+</body>
+</html>
